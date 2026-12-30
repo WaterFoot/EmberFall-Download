@@ -1,8 +1,18 @@
 {
- "version": "2.8.1",
- "size": 6975488,
- "sha256": "6f61c617ec8f1d8a9ed7d527740e7c0267e922dd63eb877a62ef5c7fe95d5fc4",
+ "version": "2.9.0",
+ "size": 6979584,
+ "sha256": "2b6ae894ce38f6f1dddc376041810d330e80de7716876702eae1de0dcd28aa1e",
  "changes": [
+  [
+   "2.9.0",
+   [
+    "Both worlds are much bigger: about two and a half times the ground, with bigger places, winding trails and side paths that loop back to the main road",
+    "Four new places in the Verdant Ruins: Mirror Mere, Foxfire Hollow, The Gilded Orchard and The Silent Cloister",
+    "Three new places in the Cinder Foundry: The Slag Yards, The Quench Vaults and The Bellows Hall",
+    "Every new place has its own landmark and its own fights, and the optional ones hide a chest",
+    "The boss arenas and boss fights are unchanged"
+   ]
+  ],
   [
    "2.8.1",
    [
@@ -88,16 +98,6 @@
    [
     "The main menu shows the version in the top left corner",
     "Gear and Skills are no longer on the main menu. Open them in a world with I and K"
-   ]
-  ],
-  [
-   "2.1.0",
-   [
-    "Emberfall runs in its own full screen window. No browser opens. F11 switches to a normal window, and the title screen has a Quit game button",
-    "Every enemy, mini boss and boss attack is redrawn: roots, stone spires, fangs, fire vents, boulders and explosions",
-    "Fixed: enemies could be knocked or pushed out of their arena, leaving you locked in with nothing to fight",
-    "Fixed: a damaged or hand-edited save could break your hero's stats. It is now repaired when it loads",
-    "Removed \"Bring my old hero\" from Settings"
    ]
   ]
  ]

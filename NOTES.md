@@ -1,8 +1,15 @@
 **Download `Emberfall.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 2.8.1 only plays with 2.8.1, so update both.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 2.9.0 only plays with 2.9.0, so update both.
 
 ### New in this version
+- Both worlds are much bigger: about two and a half times the ground, with bigger places, winding trails and side paths that loop back to the main road
+- Four new places in the Verdant Ruins: Mirror Mere, Foxfire Hollow, The Gilded Orchard and The Silent Cloister
+- Three new places in the Cinder Foundry: The Slag Yards, The Quench Vaults and The Bellows Hall
+- Every new place has its own landmark and its own fights, and the optional ones hide a chest
+- The boss arenas and boss fights are unchanged
+
+### New in 2.8.1
 - Online: if the connection drops for a moment, nobody is left stuck in a world that no longer moves. You carry on alone and can join again
 - Online: garbled messages from a friend's game can no longer crash or freeze yours or harm your hero, and the same item never arrives twice
 - Online: a friend can finish off an enemy that has only a sliver of health left
