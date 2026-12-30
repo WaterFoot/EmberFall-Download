@@ -1,8 +1,13 @@
 **Download `Emberfall.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.0.0 only plays with 4.0.0, so both players must update.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.1.0 only plays with 4.1.0, so both players must update.
 
 ### New in this version
+- The Cinder Foundry has new scenery: ash fields, iron floors, walkways, molten slag, walls, columns, chimneys, boilers and cranes are all redrawn
+- The black rock around it now stands in stepped basalt columns
+- Every path, wall and secret is exactly where it was
+
+### New in 4.0.0
 - World 4 is here: the Frostspire Wastes, for heroes of about level 19 to 24. It opens once you have beaten Mother Lumen
 - The Gale: after a clear warning the wind blows across the snow. It pushes you, foes and arrows, but never hurts. Stand behind stones and walls to stay out of it
 - Eight Name Stones to find, wind leaps across gaps, four new foes, a new mini-boss and a new main boss, all with their own music

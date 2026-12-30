@@ -1,8 +1,16 @@
 {
- "version": "4.0.0",
- "size": 7121920,
- "sha256": "d719848ed2c9afc6e75203c5035f8cb582f715bdb4129f8f9fcc9cb2e5e22ceb",
+ "version": "4.1.0",
+ "size": 7123456,
+ "sha256": "1c340ffa2b2432db3552fb0526fb7bd1575ce7ea3c8e81bb7fbf293919d5e195",
  "changes": [
+  [
+   "4.1.0",
+   [
+    "The Cinder Foundry has new scenery: ash fields, iron floors, walkways, molten slag, walls, columns, chimneys, boilers and cranes are all redrawn",
+    "The black rock around it now stands in stepped basalt columns",
+    "Every path, wall and secret is exactly where it was"
+   ]
+  ],
   [
    "4.0.0",
    [
@@ -102,16 +110,6 @@
     "Three new places in the Cinder Foundry: The Slag Yards, The Quench Vaults and The Bellows Hall",
     "Every new place has its own landmark and its own fights, and the optional ones hide a chest",
     "The boss arenas and boss fights are unchanged"
-   ]
-  ],
-  [
-   "2.8.1",
-   [
-    "Online: if the connection drops for a moment, nobody is left stuck in a world that no longer moves. You carry on alone and can join again",
-    "Online: garbled messages from a friend's game can no longer crash or freeze yours or harm your hero, and the same item never arrives twice",
-    "Online: a friend can finish off an enemy that has only a sliver of health left",
-    "When the host leaves in the middle of a fight, enemies no longer get stuck inside walls",
-    "A damaged hero file can no longer leave you with a hero who cannot play, and an over-full bag no longer loses items"
    ]
   ]
  ]
