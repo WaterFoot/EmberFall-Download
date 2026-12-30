@@ -1,8 +1,15 @@
 **Download `Emberfall.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.2.0 only plays with 4.2.0, so both players must update.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.3.0 only plays with 4.3.0, so both players must update.
 
 ### New in this version
+- A great door slams shut behind you when you step into a main boss arena, with a sound of its own. Each world has its own door. It lifts when the fight is over, and it always opens for a friend who is still outside
+- New portals: every world builds its own arch, which climbs out of the ground and opens onto a pool of stars
+- Pots and treasure chests are redrawn, and a pot now breaks into its own pieces
+- The landmarks of Worlds 1 to 3 are repainted, and many are rebuilt from scratch
+- The boss arenas of Worlds 1 to 3 have new light, worn stone and floors that look carved. Something new stands behind the main bosses of Worlds 1 and 2, and it wakes when they are enraged
+
+### New in 4.2.0
 - The Sunken Reliquary has new scenery: cathedral floors, paving, silt, walls, twisted columns, coral, sea rock and the ruins in the dark are all redrawn
 - The light on the water is finer and calmer, so lightning warnings stand out better
 - Every path, wall and secret is exactly where it was

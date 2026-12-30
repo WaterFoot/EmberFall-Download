@@ -1,8 +1,18 @@
 {
- "version": "4.2.0",
- "size": 7125504,
- "sha256": "b781d2d2c912ead0abb3f76d9221ee48b5fc683768d0b7fa7f491dff01189219",
+ "version": "4.3.0",
+ "size": 7142400,
+ "sha256": "e98d4c4d3d84d217eea24616b99febc79036eedce847e3457f5966627728664a",
  "changes": [
+  [
+   "4.3.0",
+   [
+    "A great door slams shut behind you when you step into a main boss arena, with a sound of its own. Each world has its own door. It lifts when the fight is over, and it always opens for a friend who is still outside",
+    "New portals: every world builds its own arch, which climbs out of the ground and opens onto a pool of stars",
+    "Pots and treasure chests are redrawn, and a pot now breaks into its own pieces",
+    "The landmarks of Worlds 1 to 3 are repainted, and many are rebuilt from scratch",
+    "The boss arenas of Worlds 1 to 3 have new light, worn stone and floors that look carved. Something new stands behind the main bosses of Worlds 1 and 2, and it wakes when they are enraged"
+   ]
+  ],
   [
    "4.2.0",
    [
@@ -98,16 +108,6 @@
    [
     "The two World 1 bosses are fairer for new players: their hits are lighter, they have a little less health, and on a first run they give more warning and longer openings",
     "Harder repeat runs of World 1 keep the fast boss pace"
-   ]
-  ],
-  [
-   "2.9.1",
-   [
-    "The panels in a world are smaller on big screens, so you see more of the game",
-    "New slider: Settings, Display, Panel size",
-    "Fewer items drop, so each one matters more. The bigger maps had been handing out too many",
-    "Purple and legendary items are rarer. Main bosses still always drop at least a purple weapon",
-    "Chests in optional places always hold gear, so side paths are worth it"
    ]
   ]
  ]
