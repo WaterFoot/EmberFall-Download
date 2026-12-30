@@ -1,8 +1,19 @@
 {
- "version": "4.3.0",
- "size": 7142400,
- "sha256": "e98d4c4d3d84d217eea24616b99febc79036eedce847e3457f5966627728664a",
+ "version": "4.4.0",
+ "size": 7154688,
+ "sha256": "866d60bb9823c9bd40ff5f058eae6a9a943e903c654c95c24d756ff876476f58",
  "changes": [
+  [
+   "4.4.0",
+   [
+    "The game has a new name: The Waking Lords, with a new logo. Your hero, friends and updates carry over from Emberfall",
+    "A new opening: one spark wakes the signs of all four worlds, runs past each of their masters and reaches your blade. It has its own sounds. Any key skips it, and Settings can turn it off",
+    "Moving light and shadow in the Heart of the Forge. This is a trial, and you can switch it off in Settings",
+    "World 4's landmarks, boss arenas and floors have the same finishing touches as the other worlds",
+    "Attack warnings, effects and new enemies take less work to draw, so big fights should run smoother",
+    "A few places and skills have new names"
+   ]
+  ],
   [
    "4.3.0",
    [
@@ -101,13 +112,6 @@
     "Six Saint's Candles to find and light. Light them all and treasure rises",
     "Four new foes, the Drowned Choir as mini-boss and Mother Lumen as main boss",
     "New music for the world and for both of its bosses"
-   ]
-  ],
-  [
-   "2.9.2",
-   [
-    "The two World 1 bosses are fairer for new players: their hits are lighter, they have a little less health, and on a first run they give more warning and longer openings",
-    "Harder repeat runs of World 1 keep the fast boss pace"
    ]
   ]
  ]

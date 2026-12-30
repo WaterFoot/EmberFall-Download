@@ -1,8 +1,16 @@
-**Download `Emberfall.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
+**Download `TheWakingLords.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.3.0 only plays with 4.3.0, so both players must update.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.4.0 only plays with 4.4.0, so both players must update.
 
 ### New in this version
+- The game has a new name: **The Waking Lords**, with a new logo. Your hero, friends and updates carry over from Emberfall
+- A new opening: one spark wakes the signs of all four worlds, runs past each of their masters and reaches your blade. It has its own sounds. Any key skips it, and Settings can turn it off
+- Moving light and shadow in the Heart of the Forge. This is a trial, and you can switch it off in Settings
+- World 4's landmarks, boss arenas and floors have the same finishing touches as the other worlds
+- Attack warnings, effects and new enemies take less work to draw, so big fights should run smoother
+- A few places and skills have new names
+
+### New in 4.3.0
 - A great door slams shut behind you when you step into a main boss arena, with a sound of its own. Each world has its own door. It lifts when the fight is over, and it always opens for a friend who is still outside
 - New portals: every world builds its own arch, which climbs out of the ground and opens onto a pool of stars
 - Pots and treasure chests are redrawn, and a pot now breaks into its own pieces

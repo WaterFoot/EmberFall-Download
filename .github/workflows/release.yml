@@ -15,4 +15,6 @@ jobs:
       TAG: ${{ github.ref_name }}
     steps:
       - uses: actions/checkout@v4
-      - run: gh release create "$TAG" Emberfall.exe latest.json --verify-tag --latest --title "Emberfall $TAG" --notes-file NOTES.md
+      # The same file under both names: people download the new one, and every launcher asks for Emberfall.exe
+      - run: cp Emberfall.exe TheWakingLords.exe
+      - run: gh release create "$TAG" TheWakingLords.exe Emberfall.exe latest.json --verify-tag --latest --title "The Waking Lords $TAG" --notes-file NOTES.md
