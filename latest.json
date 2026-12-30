@@ -1,8 +1,16 @@
 {
- "version": "3.3.0",
- "size": 7038464,
- "sha256": "27af320f098ff464772c2036ca34384630771e10318c2866c05babf386c6f9b9",
+ "version": "3.4.0",
+ "size": 7040000,
+ "sha256": "5f3e2b55c9fda0302056b0f9a36b39d851198fb259606cc3173b19d51dd8a22d",
  "changes": [
+  [
+   "3.4.0",
+   [
+    "Both heroes are redrawn from every side: faces, hair, and all five tiers of helmets and chest armour",
+    "The travelling merchant, the coin goblin and the lost spirit are redrawn too",
+    "Everyone moves exactly as before"
+   ]
+  ],
   [
    "3.3.0",
    [
@@ -96,15 +104,6 @@
    "2.6.0",
    [
     "Nearly every sound effect remade so no two are alike: real strings on bows, ringing steel, wood, glass, stone, bells and drums, voices for creatures and bosses, buzzing lightning, crackling fire"
-   ]
-  ],
-  [
-   "2.5.1",
-   [
-    "Enemies, heroes and the lost spirit no longer get stuck on corners, ponds and pillars",
-    "A boss that bleeds to death no longer makes its helpers die and pay out twice",
-    "Buying only a draught now counts as a finished merchant visit",
-    "Skill and legendary gear texts say exactly what they do, and the abilities page fits its window"
    ]
   ]
  ]
