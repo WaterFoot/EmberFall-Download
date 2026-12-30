@@ -1,8 +1,20 @@
 {
- "version": "3.0.0",
- "size": 7028224,
- "sha256": "e64b6230c8bccadd88ad120d51183d8aa24152f80942d3335c1c4b0b0e9df4fa",
+ "version": "3.1.0",
+ "size": 7030784,
+ "sha256": "7e45188f79c3ba4418024f7371f3266cf66314ecc0ad69d205d5cc0d5f854eca",
  "changes": [
+  [
+   "3.1.0",
+   [
+    "Jump! Space makes your hero leap, right over the ripples that bosses send along the ground",
+    "Dash is now on Shift or F, because Space is the jump",
+    "Foes answer your hits: light blows nudge them, heavy ones throw them back and they land with a thud. Fallen foes slide the way you hit them",
+    "A click during a swing now leads into the next swing, and a dash pressed during a heavy hit is no longer lost",
+    "A dash or a jump keeps your combo going",
+    "Running feet, walking foes, sword trails and your friend's swings all move at the right speed",
+    "World 3 foes splash out of water and fall apart into it, instead of soil and embers"
+   ]
+  ],
   [
    "3.0.0",
    [
@@ -95,12 +107,6 @@
     "Online: friends see which world you are in even if you entered it while connecting, dropped connections recover, and a friend who gave up joining no longer shows as joined",
     "Your journey now counts finished world events",
     "Many small fixes in the gear, worlds, friends and name windows"
-   ]
-  ],
-  [
-   "2.3.1",
-   [
-    "Emberfall is now keyboard and mouse only"
    ]
   ]
  ]
