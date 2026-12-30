@@ -1,8 +1,15 @@
 {
- "version": "2.9.1",
- "size": 6979584,
- "sha256": "820d1831daa6888e37d0e20c3f4e04fa7a12da1da12226e89f68916c6bc590d3",
+ "version": "2.9.2",
+ "size": 6980096,
+ "sha256": "8194797583969c9e3306284df0a8b9bc7c785be3c6030ad3d3b816356379e31d",
  "changes": [
+  [
+   "2.9.2",
+   [
+    "The two World 1 bosses are fairer for new players: their hits are lighter, they have a little less health, and on a first run they give more warning and longer openings",
+    "Harder repeat runs of World 1 keep the fast boss pace"
+   ]
+  ],
   [
    "2.9.1",
    [
@@ -93,14 +100,6 @@
     "Every enemy arrives, gets hit and dies in its own way. Foundry foes drop out of pipes",
     "Bosses have a bigger entrance, a transformation at half health and a long final collapse",
     "Every sound effect in the game is new"
-   ]
-  ],
-  [
-   "2.2.0",
-   [
-    "27 achievements, a few of them secret, with a pop-up when you earn one. See them all under Hero. What your hero has already done counts",
-    "All four boss arenas are redrawn in detail, and the main boss arenas change when the boss is enraged",
-    "New boss music in both worlds: a theme for each main boss that speeds up when it is enraged, and a mini boss theme for each world"
    ]
   ]
  ]

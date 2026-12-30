@@ -1,8 +1,12 @@
 **Download `Emberfall.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 2.9.1 only plays with 2.9.1, so update both.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 2.9.2 only plays with 2.9.2, so update both.
 
 ### New in this version
+- The two World 1 bosses are fairer for new players: their hits are lighter, they have a little less health, and on a first run they give more warning and longer openings
+- Harder repeat runs of World 1 keep the fast boss pace
+
+### New in 2.9.1
 - The panels in a world are smaller on big screens, so you see more of the game
 - New slider: Settings, Display, Panel size
 - Fewer items drop, so each one matters more. The bigger maps had been handing out too many
