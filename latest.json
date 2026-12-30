@@ -1,8 +1,16 @@
 {
- "version": "4.4.0",
- "size": 7154688,
- "sha256": "866d60bb9823c9bd40ff5f058eae6a9a943e903c654c95c24d756ff876476f58",
+ "version": "4.4.1",
+ "size": 7158784,
+ "sha256": "ca9c1af7f932d71644d0976c76705ce18384ffe7bbc46bd32f073d34e7328f65",
  "changes": [
+  [
+   "4.4.1",
+   [
+    "A new icon: the crowned stone face of a Lord, its eyes just lit. Windows may show the old one for a while",
+    "Play now goes straight from the launcher into the opening. The window no longer goes empty as if the game had closed",
+    "After this update, most updates go on in the window that is already open. Only a change to the Windows part of the game still restarts it"
+   ]
+  ],
   [
    "4.4.0",
    [
@@ -101,17 +109,6 @@
     "A dash or a jump keeps your combo going",
     "Running feet, walking foes, sword trails and your friend's swings all move at the right speed",
     "World 3 foes splash out of water and fall apart into it, instead of soil and embers"
-   ]
-  ],
-  [
-   "3.0.0",
-   [
-    "World 3 is here: the Sunken Reliquary, a drowned cathedral for heroes of about level 13 to 18. It opens once you have beaten the Forgemaster",
-    "Living water: lightning runs into the pools after a clear warning. It hurts foes more than you, so lure them in",
-    "Storm bells: hit one and its pool goes live",
-    "Six Saint's Candles to find and light. Light them all and treasure rises",
-    "Four new foes, the Drowned Choir as mini-boss and Mother Lumen as main boss",
-    "New music for the world and for both of its bosses"
    ]
   ]
  ]

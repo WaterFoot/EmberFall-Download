@@ -1,8 +1,13 @@
 **Download `TheWakingLords.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.4.0 only plays with 4.4.0, so both players must update.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.4.1 only plays with 4.4.1, so both players must update.
 
 ### New in this version
+- A new icon: the crowned stone face of a Lord, its eyes just lit. Windows may show the old one for a while
+- Play now goes straight from the launcher into the opening. The window no longer goes empty as if the game had closed
+- After this update, most updates go on in the window that is already open. Only a change to the Windows part of the game still restarts it
+
+### New in 4.4.0
 - The game has a new name: **The Waking Lords**, with a new logo. Your hero, friends and updates carry over from Emberfall
 - A new opening: one spark wakes the signs of all four worlds, runs past each of their masters and reaches your blade. It has its own sounds. Any key skips it, and Settings can turn it off
 - Moving light and shadow in the Heart of the Forge. This is a trial, and you can switch it off in Settings
