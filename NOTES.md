@@ -1,8 +1,13 @@
 **Download `Emberfall.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.1.0 only plays with 4.1.0, so both players must update.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.2.0 only plays with 4.2.0, so both players must update.
 
 ### New in this version
+- The Sunken Reliquary has new scenery: cathedral floors, paving, silt, walls, twisted columns, coral, sea rock and the ruins in the dark are all redrawn
+- The light on the water is finer and calmer, so lightning warnings stand out better
+- Every path, wall and secret is exactly where it was
+
+### New in 4.1.0
 - The Cinder Foundry has new scenery: ash fields, iron floors, walkways, molten slag, walls, columns, chimneys, boilers and cranes are all redrawn
 - The black rock around it now stands in stepped basalt columns
 - Every path, wall and secret is exactly where it was

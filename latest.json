@@ -1,8 +1,16 @@
 {
- "version": "4.1.0",
- "size": 7123456,
- "sha256": "1c340ffa2b2432db3552fb0526fb7bd1575ce7ea3c8e81bb7fbf293919d5e195",
+ "version": "4.2.0",
+ "size": 7125504,
+ "sha256": "b781d2d2c912ead0abb3f76d9221ee48b5fc683768d0b7fa7f491dff01189219",
  "changes": [
+  [
+   "4.2.0",
+   [
+    "The Sunken Reliquary has new scenery: cathedral floors, paving, silt, walls, twisted columns, coral, sea rock and the ruins in the dark are all redrawn",
+    "The light on the water is finer and calmer, so lightning warnings stand out better",
+    "Every path, wall and secret is exactly where it was"
+   ]
+  ],
   [
    "4.1.0",
    [
@@ -100,16 +108,6 @@
     "Fewer items drop, so each one matters more. The bigger maps had been handing out too many",
     "Purple and legendary items are rarer. Main bosses still always drop at least a purple weapon",
     "Chests in optional places always hold gear, so side paths are worth it"
-   ]
-  ],
-  [
-   "2.9.0",
-   [
-    "Both worlds are much bigger: about twice the ground to walk, with bigger places, winding trails and side paths that loop back to the main road",
-    "Four new places in the Verdant Ruins: Mirror Mere, Foxfire Hollow, The Gilded Orchard and The Silent Cloister",
-    "Three new places in the Cinder Foundry: The Slag Yards, The Quench Vaults and The Bellows Hall",
-    "Every new place has its own landmark and its own fights, and the optional ones hide a chest",
-    "The boss arenas and boss fights are unchanged"
    ]
   ]
  ]
