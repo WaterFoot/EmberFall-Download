@@ -1,8 +1,19 @@
 {
- "version": "2.9.2",
- "size": 6980096,
- "sha256": "8194797583969c9e3306284df0a8b9bc7c785be3c6030ad3d3b816356379e31d",
+ "version": "3.0.0",
+ "size": 7028224,
+ "sha256": "e64b6230c8bccadd88ad120d51183d8aa24152f80942d3335c1c4b0b0e9df4fa",
  "changes": [
+  [
+   "3.0.0",
+   [
+    "World 3 is here: the Sunken Reliquary, a drowned cathedral for heroes of about level 13 to 18. It opens once you have beaten the Forgemaster",
+    "Living water: lightning runs into the pools after a clear warning. It hurts foes more than you, so lure them in",
+    "Storm bells: hit one and its pool goes live",
+    "Six Saint's Candles to find and light. Light them all and treasure rises",
+    "Four new foes, the Drowned Choir as mini-boss and Mother Lumen as main boss",
+    "New music for the world and for both of its bosses"
+   ]
+  ],
   [
    "2.9.2",
    [
@@ -90,16 +101,6 @@
    "2.3.1",
    [
     "Emberfall is now keyboard and mouse only"
-   ]
-  ],
-  [
-   "2.3.0",
-   [
-    "New effects for all five weapons: sparks along every swing, glowing arrows with trails that stick in what they hit, hammer blows that crack the ground",
-    "New effects for the dash, the perfect dodge and all six abilities, and a chime when your ability is ready again",
-    "Every enemy arrives, gets hit and dies in its own way. Foundry foes drop out of pipes",
-    "Bosses have a bigger entrance, a transformation at half health and a long final collapse",
-    "Every sound effect in the game is new"
    ]
   ]
  ]

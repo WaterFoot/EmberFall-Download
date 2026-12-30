@@ -1,8 +1,16 @@
 **Download `Emberfall.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 2.9.2 only plays with 2.9.2, so update both.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 3.0.0 only plays with 3.0.0, so update both.
 
 ### New in this version
+- World 3 is here: the Sunken Reliquary, a drowned cathedral for heroes of about level 13 to 18. It opens once you have beaten the Forgemaster
+- Living water: lightning runs into the pools after a clear warning. It hurts foes more than you, so lure them in
+- Storm bells: hit one and its pool goes live
+- Six Saint's Candles to find and light. Light them all and treasure rises
+- Four new foes, the Drowned Choir as mini-boss and Mother Lumen as main boss
+- New music for the world and for both of its bosses
+
+### New in 2.9.2
 - The two World 1 bosses are fairer for new players: their hits are lighter, they have a little less health, and on a first run they give more warning and longer openings
 - Harder repeat runs of World 1 keep the fast boss pace
 
