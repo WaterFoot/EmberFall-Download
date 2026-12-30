@@ -1,0 +1,94 @@
+{
+ "version": "2.8.0",
+ "size": 6972928,
+ "sha256": "7cf7c10768d1fa525c1fd05277ac27c5e49b8960a88e5dfe9a6b63572a6acea1",
+ "changes": [
+  [
+   "2.8.0",
+   [
+    "Emberfall now opens on a launcher. It tells you when there is an update, shows what is new and installs it for you, so you never have to download the file by hand again",
+    "No internet, or not now? Just press Play"
+   ]
+  ],
+  [
+   "2.7.0",
+   [
+    "Every change of screen has its own look: leaves close over the way into the Verdant Ruins, molten metal pours down for the Cinder Foundry, two fires meet when you join a friend, and the light shrinks to one ember when you leave",
+    "Thin mist drifts through the Verdant Ruins. The Cinder Foundry has heat haze and embers that wander on the hot air. Both clear away for boss fights"
+   ]
+  ],
+  [
+   "2.6.0",
+   [
+    "Nearly every sound effect remade so no two are alike: real strings on bows, ringing steel, wood, glass, stone, bells and drums, voices for creatures and bosses, buzzing lightning, crackling fire"
+   ]
+  ],
+  [
+   "2.5.1",
+   [
+    "Enemies, heroes and the lost spirit no longer get stuck on corners, ponds and pillars",
+    "A boss that bleeds to death no longer makes its helpers die and pay out twice",
+    "Buying only a draught now counts as a finished merchant visit",
+    "Skill and legendary gear texts say exactly what they do, and the abilities page fits its window"
+   ]
+  ],
+  [
+   "2.5.0",
+   [
+    "Team attacks in co-op: an ability leaves a glowing ring for 3 seconds. Use yours inside it and both become one big attack",
+    "Six special pairs: Fire Tornado (Stormcaller and Pyre), Thunder Slam (Vanguard and Stormcaller), Burning Shadows (Shade and Pyre), Ancient Guardian (Beastkeeper and Lifebinder), Night Hunt (Shade and Beastkeeper), Sanctuary (Vanguard and Lifebinder). Every other pair makes a Twin Burst"
+   ]
+  ],
+  [
+   "2.4.0",
+   [
+    "New music for exploring the Verdant Ruins and the Cinder Foundry",
+    "Closing the game no longer loses what you earned since the last save",
+    "Online: friends see which world you are in even if you entered it while connecting, dropped connections recover, and a friend who gave up joining no longer shows as joined",
+    "Your journey now counts finished world events",
+    "Many small fixes in the gear, worlds, friends and name windows"
+   ]
+  ],
+  [
+   "2.3.1",
+   [
+    "Emberfall is now keyboard and mouse only"
+   ]
+  ],
+  [
+   "2.3.0",
+   [
+    "New effects for all five weapons: sparks along every swing, glowing arrows with trails that stick in what they hit, hammer blows that crack the ground",
+    "New effects for the dash, the perfect dodge and all six abilities, and a chime when your ability is ready again",
+    "Every enemy arrives, gets hit and dies in its own way. Foundry foes drop out of pipes",
+    "Bosses have a bigger entrance, a transformation at half health and a long final collapse",
+    "Every sound effect in the game is new"
+   ]
+  ],
+  [
+   "2.2.0",
+   [
+    "27 achievements, a few of them secret, with a pop-up when you earn one. See them all under Hero. What your hero has already done counts",
+    "All four boss arenas are redrawn in detail, and the main boss arenas change when the boss is enraged",
+    "New boss music in both worlds: a theme for each main boss that speeds up when it is enraged, and a mini boss theme for each world"
+   ]
+  ],
+  [
+   "2.1.2",
+   [
+    "The main menu shows the version in the top left corner",
+    "Gear and Skills are no longer on the main menu. Open them in a world with I and K"
+   ]
+  ],
+  [
+   "2.1.0",
+   [
+    "Emberfall runs in its own full screen window. No browser opens. F11 switches to a normal window, and the title screen has a Quit game button",
+    "Every enemy, mini boss and boss attack is redrawn: roots, stone spires, fangs, fire vents, boulders and explosions",
+    "Fixed: enemies could be knocked or pushed out of their arena, leaving you locked in with nothing to fight",
+    "Fixed: a damaged or hand-edited save could break your hero's stats. It is now repaired when it loads",
+    "Removed \"Bring my old hero\" from Settings"
+   ]
+  ]
+ ]
+}

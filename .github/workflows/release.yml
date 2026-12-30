@@ -1,0 +1,18 @@
+# Puts Emberfall.exe and latest.json on the Releases page. Started by the tag that tools/publish.mjs pushes.
+# Both files go up in one step, so the launcher never sees a new version without its exe.
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release create "$TAG" Emberfall.exe latest.json --verify-tag --latest --title "Emberfall $TAG" --notes-file NOTES.md
