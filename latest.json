@@ -1,12 +1,22 @@
 {
- "version": "2.9.0",
+ "version": "2.9.1",
  "size": 6979584,
- "sha256": "2b6ae894ce38f6f1dddc376041810d330e80de7716876702eae1de0dcd28aa1e",
+ "sha256": "820d1831daa6888e37d0e20c3f4e04fa7a12da1da12226e89f68916c6bc590d3",
  "changes": [
+  [
+   "2.9.1",
+   [
+    "The panels in a world are smaller on big screens, so you see more of the game",
+    "New slider: Settings, Display, Panel size",
+    "Fewer items drop, so each one matters more. The bigger maps had been handing out too many",
+    "Purple and legendary items are rarer. Main bosses still always drop at least a purple weapon",
+    "Chests in optional places always hold gear, so side paths are worth it"
+   ]
+  ],
   [
    "2.9.0",
    [
-    "Both worlds are much bigger: about two and a half times the ground, with bigger places, winding trails and side paths that loop back to the main road",
+    "Both worlds are much bigger: about twice the ground to walk, with bigger places, winding trails and side paths that loop back to the main road",
     "Four new places in the Verdant Ruins: Mirror Mere, Foxfire Hollow, The Gilded Orchard and The Silent Cloister",
     "Three new places in the Cinder Foundry: The Slag Yards, The Quench Vaults and The Bellows Hall",
     "Every new place has its own landmark and its own fights, and the optional ones hide a chest",
@@ -91,13 +101,6 @@
     "27 achievements, a few of them secret, with a pop-up when you earn one. See them all under Hero. What your hero has already done counts",
     "All four boss arenas are redrawn in detail, and the main boss arenas change when the boss is enraged",
     "New boss music in both worlds: a theme for each main boss that speeds up when it is enraged, and a mini boss theme for each world"
-   ]
-  ],
-  [
-   "2.1.2",
-   [
-    "The main menu shows the version in the top left corner",
-    "Gear and Skills are no longer on the main menu. Open them in a world with I and K"
    ]
   ]
  ]

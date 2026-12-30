@@ -1,9 +1,16 @@
 **Download `Emberfall.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 2.9.0 only plays with 2.9.0, so update both.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 2.9.1 only plays with 2.9.1, so update both.
 
 ### New in this version
-- Both worlds are much bigger: about two and a half times the ground, with bigger places, winding trails and side paths that loop back to the main road
+- The panels in a world are smaller on big screens, so you see more of the game
+- New slider: Settings, Display, Panel size
+- Fewer items drop, so each one matters more. The bigger maps had been handing out too many
+- Purple and legendary items are rarer. Main bosses still always drop at least a purple weapon
+- Chests in optional places always hold gear, so side paths are worth it
+
+### New in 2.9.0
+- Both worlds are much bigger: about twice the ground to walk, with bigger places, winding trails and side paths that loop back to the main road
 - Four new places in the Verdant Ruins: Mirror Mere, Foxfire Hollow, The Gilded Orchard and The Silent Cloister
 - Three new places in the Cinder Foundry: The Slag Yards, The Quench Vaults and The Bellows Hall
 - Every new place has its own landmark and its own fights, and the optional ones hide a chest
