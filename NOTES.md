@@ -1,8 +1,13 @@
 **Download `Emberfall.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 3.1.0 only plays with 3.1.0, so update both.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 3.2.0 only plays with 3.2.0, so update both.
 
 ### New in this version
+- The four small foes of World 3 are redrawn: Lantern Eel, Deacon, Reliquary Crab and jellyfish
+- They now turn: you see their front when they come down the screen and their back when they go up
+- New movement for all four, from walking and swimming to attacks, hits and falls
+
+### New in 3.1.0
 - Jump! Space makes your hero leap, right over the ripples that bosses send along the ground
 - Dash is now on Shift or F, because Space is the jump
 - Foes answer your hits: light blows nudge them, heavy ones throw them back and they land with a thud. Fallen foes slide the way you hit them

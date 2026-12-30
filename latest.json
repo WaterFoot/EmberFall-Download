@@ -1,8 +1,16 @@
 {
- "version": "3.1.0",
- "size": 7030784,
- "sha256": "7e45188f79c3ba4418024f7371f3266cf66314ecc0ad69d205d5cc0d5f854eca",
+ "version": "3.2.0",
+ "size": 7035392,
+ "sha256": "fe7994b119a7b3d08a20b0071450c1ca7a2848824daee88237658e87f0e9da6a",
  "changes": [
+  [
+   "3.2.0",
+   [
+    "The four small foes of World 3 are redrawn: Lantern Eel, Deacon, Reliquary Crab and jellyfish",
+    "They now turn: you see their front when they come down the screen and their back when they go up",
+    "New movement for all four, from walking and swimming to attacks, hits and falls"
+   ]
+  ],
   [
    "3.1.0",
    [
@@ -97,16 +105,6 @@
    [
     "Team attacks in co-op: an ability leaves a glowing ring for 3 seconds. Use yours inside it and both become one big attack",
     "Six special pairs: Fire Tornado (Stormcaller and Pyre), Thunder Slam (Vanguard and Stormcaller), Burning Shadows (Shade and Pyre), Ancient Guardian (Beastkeeper and Lifebinder), Night Hunt (Shade and Beastkeeper), Sanctuary (Vanguard and Lifebinder). Every other pair makes a Twin Burst"
-   ]
-  ],
-  [
-   "2.4.0",
-   [
-    "New music for exploring the Verdant Ruins and the Cinder Foundry",
-    "Closing the game no longer loses what you earned since the last save",
-    "Online: friends see which world you are in even if you entered it while connecting, dropped connections recover, and a friend who gave up joining no longer shows as joined",
-    "Your journey now counts finished world events",
-    "Many small fixes in the gear, worlds, friends and name windows"
    ]
   ]
  ]
