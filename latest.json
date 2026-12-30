@@ -1,8 +1,20 @@
 {
- "version": "3.6.0",
- "size": 7051776,
- "sha256": "c576350f5c9d2c4c72e68c8328e2b1431fc200c4d549fe7707d8f652ae8accfb",
+ "version": "4.0.0",
+ "size": 7121920,
+ "sha256": "d719848ed2c9afc6e75203c5035f8cb582f715bdb4129f8f9fcc9cb2e5e22ceb",
  "changes": [
+  [
+   "4.0.0",
+   [
+    "World 4 is here: the Frostspire Wastes, for heroes of about level 19 to 24. It opens once you have beaten Mother Lumen",
+    "The Gale: after a clear warning the wind blows across the snow. It pushes you, foes and arrows, but never hurts. Stand behind stones and walls to stay out of it",
+    "Eight Name Stones to find, wind leaps across gaps, four new foes, a new mini-boss and a new main boss, all with their own music",
+    "Secret rooms: five in each of the four worlds. Look for cracked spots and hit them",
+    "Trees, pillars and small scenery now break. Boss arenas and the wind stones of World 4 always stand",
+    "A cleaner mini map, which shows a secret room in gold once you have found it",
+    "Playing online: both players need this version"
+   ]
+  ],
   [
    "3.6.0",
    [
@@ -100,13 +112,6 @@
     "Online: a friend can finish off an enemy that has only a sliver of health left",
     "When the host leaves in the middle of a fight, enemies no longer get stuck inside walls",
     "A damaged hero file can no longer leave you with a hero who cannot play, and an over-full bag no longer loses items"
-   ]
-  ],
-  [
-   "2.8.0",
-   [
-    "Emberfall now opens on a launcher. It tells you when there is an update, shows what is new and installs it for you, so you never have to download the file by hand again",
-    "No internet, or not now? Just press Play"
    ]
   ]
  ]

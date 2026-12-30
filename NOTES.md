@@ -1,8 +1,17 @@
 **Download `Emberfall.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 3.6.0 only plays with 3.6.0, so update both.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.0.0 only plays with 4.0.0, so both players must update.
 
 ### New in this version
+- World 4 is here: the Frostspire Wastes, for heroes of about level 19 to 24. It opens once you have beaten Mother Lumen
+- The Gale: after a clear warning the wind blows across the snow. It pushes you, foes and arrows, but never hurts. Stand behind stones and walls to stay out of it
+- Eight Name Stones to find, wind leaps across gaps, four new foes, a new mini-boss and a new main boss, all with their own music
+- Secret rooms: five in each of the four worlds. Look for cracked spots and hit them
+- Trees, pillars and small scenery now break. Boss arenas and the wind stones of World 4 always stand
+- A cleaner mini map, which shows a secret room in gold once you have found it
+- Playing online: both players need this version
+
+### New in 3.6.0
 - The Verdant Ruins have new scenery: meadows, roads, temple floors, water, walls, pillars, trees, bushes and flowers are all redrawn
 - The temple floors are calmer, so enemies stand out better
 - Every path, wall and secret is exactly where it was
