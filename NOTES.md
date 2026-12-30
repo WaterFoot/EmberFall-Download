@@ -1,8 +1,13 @@
 **Download `Emberfall.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 3.5.0 only plays with 3.5.0, so update both.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 3.6.0 only plays with 3.6.0, so update both.
 
 ### New in this version
+- The Verdant Ruins have new scenery: meadows, roads, temple floors, water, walls, pillars, trees, bushes and flowers are all redrawn
+- The temple floors are calmer, so enemies stand out better
+- Every path, wall and secret is exactly where it was
+
+### New in 3.5.0
 - All eight small enemies of the Verdant Ruins and the Cinder Foundry are redrawn, and now turn to show their front and back
 - All 25 weapons, the gloves and the boots are redrawn
 - With this, every character in the game has its new look. Attacks and timing are exactly as before

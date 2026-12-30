@@ -1,8 +1,16 @@
 {
- "version": "3.5.0",
- "size": 7050240,
- "sha256": "aae4144fb0b2591f31c88417742516740c0a01bc5245237220f785dc0eb00c6b",
+ "version": "3.6.0",
+ "size": 7051776,
+ "sha256": "c576350f5c9d2c4c72e68c8328e2b1431fc200c4d549fe7707d8f652ae8accfb",
  "changes": [
+  [
+   "3.6.0",
+   [
+    "The Verdant Ruins have new scenery: meadows, roads, temple floors, water, walls, pillars, trees, bushes and flowers are all redrawn",
+    "The temple floors are calmer, so enemies stand out better",
+    "Every path, wall and secret is exactly where it was"
+   ]
+  ],
   [
    "3.5.0",
    [
@@ -99,13 +107,6 @@
    [
     "Emberfall now opens on a launcher. It tells you when there is an update, shows what is new and installs it for you, so you never have to download the file by hand again",
     "No internet, or not now? Just press Play"
-   ]
-  ],
-  [
-   "2.7.0",
-   [
-    "Every change of screen has its own look: leaves close over the way into the Verdant Ruins, molten metal pours down for the Cinder Foundry, two fires meet when you join a friend, and the light shrinks to one ember when you leave",
-    "Thin mist drifts through the Verdant Ruins. The Cinder Foundry has heat haze and embers that wander on the hot air. Both clear away for boss fights"
    ]
   ]
  ]
