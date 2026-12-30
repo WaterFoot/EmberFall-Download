@@ -1,8 +1,12 @@
 **Download `Emberfall.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 3.2.0 only plays with 3.2.0, so update both.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 3.3.0 only plays with 3.3.0, so update both.
 
 ### New in this version
+- All six bosses are redrawn: Mossback Warden, Thornheart Colossus, Ironmaw, the Forgemaster, the Drowned Choir and Mother Lumen
+- They move and strike exactly as before, so everything you learned about them still works
+
+### New in 3.2.0
 - The four small foes of World 3 are redrawn: Lantern Eel, Deacon, Reliquary Crab and jellyfish
 - They now turn: you see their front when they come down the screen and their back when they go up
 - New movement for all four, from walking and swimming to attacks, hits and falls

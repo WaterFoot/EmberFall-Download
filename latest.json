@@ -1,8 +1,15 @@
 {
- "version": "3.2.0",
- "size": 7035392,
- "sha256": "fe7994b119a7b3d08a20b0071450c1ca7a2848824daee88237658e87f0e9da6a",
+ "version": "3.3.0",
+ "size": 7038464,
+ "sha256": "27af320f098ff464772c2036ca34384630771e10318c2866c05babf386c6f9b9",
  "changes": [
+  [
+   "3.3.0",
+   [
+    "All six bosses are redrawn: Mossback Warden, Thornheart Colossus, Ironmaw, the Forgemaster, the Drowned Choir and Mother Lumen",
+    "They move and strike exactly as before, so everything you learned about them still works"
+   ]
+  ],
   [
    "3.2.0",
    [
@@ -98,13 +105,6 @@
     "A boss that bleeds to death no longer makes its helpers die and pay out twice",
     "Buying only a draught now counts as a finished merchant visit",
     "Skill and legendary gear texts say exactly what they do, and the abilities page fits its window"
-   ]
-  ],
-  [
-   "2.5.0",
-   [
-    "Team attacks in co-op: an ability leaves a glowing ring for 3 seconds. Use yours inside it and both become one big attack",
-    "Six special pairs: Fire Tornado (Stormcaller and Pyre), Thunder Slam (Vanguard and Stormcaller), Burning Shadows (Shade and Pyre), Ancient Guardian (Beastkeeper and Lifebinder), Night Hunt (Shade and Beastkeeper), Sanctuary (Vanguard and Lifebinder). Every other pair makes a Twin Burst"
    ]
   ]
  ]
