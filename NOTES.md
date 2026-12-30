@@ -1,8 +1,13 @@
 **Download `Emberfall.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 3.4.0 only plays with 3.4.0, so update both.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 3.5.0 only plays with 3.5.0, so update both.
 
 ### New in this version
+- All eight small enemies of the Verdant Ruins and the Cinder Foundry are redrawn, and now turn to show their front and back
+- All 25 weapons, the gloves and the boots are redrawn
+- With this, every character in the game has its new look. Attacks and timing are exactly as before
+
+### New in 3.4.0
 - Both heroes are redrawn from every side: faces, hair, and all five tiers of helmets and chest armour
 - The travelling merchant, the coin goblin and the lost spirit are redrawn too
 - Everyone moves exactly as before

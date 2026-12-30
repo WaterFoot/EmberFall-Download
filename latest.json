@@ -1,8 +1,16 @@
 {
- "version": "3.4.0",
- "size": 7040000,
- "sha256": "5f3e2b55c9fda0302056b0f9a36b39d851198fb259606cc3173b19d51dd8a22d",
+ "version": "3.5.0",
+ "size": 7050240,
+ "sha256": "aae4144fb0b2591f31c88417742516740c0a01bc5245237220f785dc0eb00c6b",
  "changes": [
+  [
+   "3.5.0",
+   [
+    "All eight small enemies of the Verdant Ruins and the Cinder Foundry are redrawn, and now turn to show their front and back",
+    "All 25 weapons, the gloves and the boots are redrawn",
+    "With this, every character in the game has its new look. Attacks and timing are exactly as before"
+   ]
+  ],
   [
    "3.4.0",
    [
@@ -98,12 +106,6 @@
    [
     "Every change of screen has its own look: leaves close over the way into the Verdant Ruins, molten metal pours down for the Cinder Foundry, two fires meet when you join a friend, and the light shrinks to one ember when you leave",
     "Thin mist drifts through the Verdant Ruins. The Cinder Foundry has heat haze and embers that wander on the hot air. Both clear away for boss fights"
-   ]
-  ],
-  [
-   "2.6.0",
-   [
-    "Nearly every sound effect remade so no two are alike: real strings on bows, ringing steel, wood, glass, stone, bells and drums, voices for creatures and bosses, buzzing lightning, crackling fire"
    ]
   ]
  ]
