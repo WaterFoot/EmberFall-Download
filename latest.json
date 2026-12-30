@@ -1,8 +1,18 @@
 {
- "version": "2.8.0",
- "size": 6972928,
- "sha256": "7cf7c10768d1fa525c1fd05277ac27c5e49b8960a88e5dfe9a6b63572a6acea1",
+ "version": "2.8.1",
+ "size": 6975488,
+ "sha256": "6f61c617ec8f1d8a9ed7d527740e7c0267e922dd63eb877a62ef5c7fe95d5fc4",
  "changes": [
+  [
+   "2.8.1",
+   [
+    "Online: if the connection drops for a moment, nobody is left stuck in a world that no longer moves. You carry on alone and can join again",
+    "Online: garbled messages from a friend's game can no longer crash or freeze yours or harm your hero, and the same item never arrives twice",
+    "Online: a friend can finish off an enemy that has only a sliver of health left",
+    "When the host leaves in the middle of a fight, enemies no longer get stuck inside walls",
+    "A damaged hero file can no longer leave you with a hero who cannot play, and an over-full bag no longer loses items"
+   ]
+  ],
   [
    "2.8.0",
    [
