@@ -1,8 +1,14 @@
 {
- "version": "4.4.2",
+ "version": "4.4.3",
  "size": 7163904,
- "sha256": "51130053c2aec4c5d3a2c7340ede0a7372d7e844bb5313c2ed51e11b2734c0bc",
+ "sha256": "9e16345937987e1627cd4274314ddf02083b33c52e9646c4471a4b19ea2d4b45",
  "changes": [
+  [
+   "4.4.3",
+   [
+    "Fixed: after the opening and a long run through a world, the main boss was being drawn again in the middle of its own fight, which could make the fight stutter"
+   ]
+  ],
   [
    "4.4.2",
    [
@@ -95,14 +101,6 @@
    [
     "All six bosses are redrawn: Mossback Warden, Thornheart Colossus, Ironmaw, the Forgemaster, the Drowned Choir and Mother Lumen",
     "They move and strike exactly as before, so everything you learned about them still works"
-   ]
-  ],
-  [
-   "3.2.0",
-   [
-    "The four small foes of World 3 are redrawn: Lantern Eel, Deacon, Reliquary Crab and jellyfish",
-    "They now turn: you see their front when they come down the screen and their back when they go up",
-    "New movement for all four, from walking and swimming to attacks, hits and falls"
    ]
   ]
  ]
