@@ -1,8 +1,17 @@
 {
- "version": "6.2.0",
+ "version": "6.2.1",
  "size": 7402496,
- "sha256": "42c6bb07a267145552443cc4a7b96a6e91c99f971b1ca603b254eb12fd7a98a4",
+ "sha256": "61d4c5e0543d519b735cc710da33f05d0201a97327a95629e61ca0bfd98d7be7",
  "changes": [
+  [
+   "6.2.1",
+   [
+    "The merchant's house now stands in Lanternrest, right beside where you start, and no longer in the five worlds. New wares each time you come home, and better ones for every world you win",
+    "Fixed: the house was hard to get into. Stand anywhere in front of the door and press E, or walk up into it. E takes you out again too",
+    "A small house on the map shows where it is",
+    "Both players need this version to play together. Your hero, gear and friends stay as they are"
+   ]
+  ],
   [
    "6.2.0",
    [
@@ -118,12 +127,6 @@
    "4.4.3",
    [
     "Fixed: after the opening and a long run through a world, the main boss was being drawn again in the middle of its own fight, which could make the fight stutter"
-   ]
-  ],
-  [
-   "4.4.2",
-   [
-    "When an update has to restart the game, the old window now stays until the new one is up in the same place, so your desktop no longer shows in between. This starts with the next update: this one still restarts the old way"
    ]
   ]
  ]
