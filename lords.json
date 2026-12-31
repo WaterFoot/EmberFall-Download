@@ -1,8 +1,17 @@
 {
- "version": "6.2.1",
- "size": 7402496,
- "sha256": "61d4c5e0543d519b735cc710da33f05d0201a97327a95629e61ca0bfd98d7be7",
+ "version": "6.2.2",
+ "size": 7403520,
+ "sha256": "9c950e56428d802d8c602b47172302eac340a7a1abd04d5769510d3cc8621050",
  "changes": [
+  [
+   "6.2.2",
+   [
+    "You can pet the merchant's cat: stand by it and press E. It wakes up, purrs and meows",
+    "The merchant sells gear only, no more healing",
+    "The opening now shows the name of the game first, and then the Lords",
+    "Both players need this version to play together. Your hero, gear and friends stay as they are"
+   ]
+  ],
   [
    "6.2.1",
    [
@@ -121,12 +130,6 @@
     "Fixed: on a computer drawing about 30 frames a second, the music could stay the same when it should have changed",
     "Fixed: \"Play alone\" could still invite the friend you had picked before",
     "Fixed: a damaged save could lose a piece of gear you were wearing when you took it off"
-   ]
-  ],
-  [
-   "4.4.3",
-   [
-    "Fixed: after the opening and a long run through a world, the main boss was being drawn again in the middle of its own fight, which could make the fight stutter"
    ]
   ]
  ]

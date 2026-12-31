@@ -1,8 +1,14 @@
 **Download `TheWakingLords.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 6.2.1 only plays with 6.2.1, so both players must update.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 6.2.2 only plays with 6.2.2, so both players must update.
 
 ### New in this version
+- You can pet the merchant's cat: stand by it and press E. It wakes up, purrs and meows
+- The merchant sells gear only, no more healing
+- The opening now shows the name of the game first, and then the Lords
+- Both players need this version to play together. Your hero, gear and friends stay as they are
+
+### New in 6.2.1
 - The merchant's house now stands in Lanternrest, right beside where you start, and no longer in the five worlds. New wares each time you come home, and better ones for every world you win
 - Fixed: the house was hard to get into. Stand anywhere in front of the door and press E, or walk up into it. E takes you out again too
 - A small house on the map shows where it is
