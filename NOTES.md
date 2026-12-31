@@ -1,8 +1,15 @@
 **Download `TheWakingLords.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.4.3 only plays with 4.4.3, so both players must update.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.5.0 only plays with 4.5.0, so both players must update.
 
 ### New in this version
+- A bigger opening: the Lords open their eyes in the dark and wake with their worlds, your blade answers, and one cut opens on the title. It has new sounds
+- Fixed: after a main boss falls it stays quiet until the portal opens. The exploring music used to start again at once
+- Fixed: on a computer drawing about 30 frames a second, the music could stay the same when it should have changed
+- Fixed: "Play alone" could still invite the friend you had picked before
+- Fixed: a damaged save could lose a piece of gear you were wearing when you took it off
+
+### New in 4.4.3
 - Fixed: after the opening and a long run through a world, the main boss was being drawn again in the middle of its own fight, which could make the fight stutter
 
 ### New in 4.4.2

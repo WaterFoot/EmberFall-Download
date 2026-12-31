@@ -1,8 +1,18 @@
 {
- "version": "4.4.3",
- "size": 7163904,
- "sha256": "9e16345937987e1627cd4274314ddf02083b33c52e9646c4471a4b19ea2d4b45",
+ "version": "4.5.0",
+ "size": 7166976,
+ "sha256": "f7c90e37213b693fc420fcc694b58d260dd10a926cd9b4be222bdc8679e3433e",
  "changes": [
+  [
+   "4.5.0",
+   [
+    "A bigger opening: the Lords open their eyes in the dark and wake with their worlds, your blade answers, and one cut opens on the title. It has new sounds",
+    "Fixed: after a main boss falls it stays quiet until the portal opens. The exploring music used to start again at once",
+    "Fixed: on a computer drawing about 30 frames a second, the music could stay the same when it should have changed",
+    "Fixed: \"Play alone\" could still invite the friend you had picked before",
+    "Fixed: a damaged save could lose a piece of gear you were wearing when you took it off"
+   ]
+  ],
   [
    "4.4.3",
    [
@@ -94,13 +104,6 @@
     "Both heroes are redrawn from every side: faces, hair, and all five tiers of helmets and chest armour",
     "The travelling merchant, the coin goblin and the lost spirit are redrawn too",
     "Everyone moves exactly as before"
-   ]
-  ],
-  [
-   "3.3.0",
-   [
-    "All six bosses are redrawn: Mossback Warden, Thornheart Colossus, Ironmaw, the Forgemaster, the Drowned Choir and Mother Lumen",
-    "They move and strike exactly as before, so everything you learned about them still works"
    ]
   ]
  ]
