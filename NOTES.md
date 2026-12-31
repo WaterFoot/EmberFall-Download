@@ -1,8 +1,20 @@
 **Download `TheWakingLords.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 6.1.1 only plays with 6.1.1, so both players must update.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 6.1.2 only plays with 6.1.2, so both players must update.
 
 ### New in this version
+- Playing together: after a short connection drop, your friend still gets the gates, cleared areas, loot, rewards and wins they missed, once each
+- Fixed: a friend who woke up at the checkpoint counted as a rescue
+- Fixed: a friend who joined during a guardian fight could hear another world's song
+- Fixed: the boss bar now says "Defeated" whenever the boss dies, and no longer when you walk away from it
+- Fixed: villagers you meet early in a friend's village now say why they can't help yet, instead of showing a button that does nothing
+- Fixed: the forge, the shop and the other village windows fit their contents on 4K screens
+- Fixed: a cursed shrine now says why it sleeps while a fight is going on somewhere else
+- Fixed: healing bonuses show the real number. They stop counting at +100%, as they always did; healing itself is unchanged
+- Fixed: a legendary power you already have from a skill no longer shows as a gain
+- Both players need this version to play together. Your hero, gear and friends stay as they are
+
+### New in 6.1
 - Weather. It comes and goes, and every world has its own: rain, thunderstorms and blowing leaves in Verdant Ruins, ash and sparks in Cinder Foundry, dripping water in the Sunken Reliquary, snow and blizzards in Frostspire Wastes, stardust and shooting stars in the Astral Abyss. Lanternrest gets rain, leaves and a little snow
 - Weather is only to look at and listen to. It clears away for boss fights, and two friends see the same sky. Settings can turn it off
 - A new level now arrives as a beam of light from the sky, with a gold ring on the ground and a title that shows what you gained. You see your friend's new levels too

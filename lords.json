@@ -1,10 +1,25 @@
 {
- "version": "6.1.1",
- "size": 7335424,
- "sha256": "cfb0b5bd3502e7a0217d9bffbb1094e34b073c3612212bb4a417fa96cb452ea9",
+ "version": "6.1.2",
+ "size": 7335936,
+ "sha256": "99e7230d5375a465b9b99b410c39fc4dbfa9227f77c3dc5f69f1551f351842a6",
  "changes": [
   [
-   "6.1.1",
+   "6.1.2",
+   [
+    "Playing together: after a short connection drop, your friend still gets the gates, cleared areas, loot, rewards and wins they missed, once each",
+    "Fixed: a friend who woke up at the checkpoint counted as a rescue",
+    "Fixed: a friend who joined during a guardian fight could hear another world's song",
+    "Fixed: the boss bar now says \"Defeated\" whenever the boss dies, and no longer when you walk away from it",
+    "Fixed: villagers you meet early in a friend's village now say why they can't help yet, instead of showing a button that does nothing",
+    "Fixed: the forge, the shop and the other village windows fit their contents on 4K screens",
+    "Fixed: a cursed shrine now says why it sleeps while a fight is going on somewhere else",
+    "Fixed: healing bonuses show the real number. They stop counting at +100%, as they always did; healing itself is unchanged",
+    "Fixed: a legendary power you already have from a skill no longer shows as a gain",
+    "Both players need this version to play together. Your hero, gear and friends stay as they are"
+   ]
+  ],
+  [
+   "6.1",
    [
     "Weather. It comes and goes, and every world has its own: rain, thunderstorms and blowing leaves in Verdant Ruins, ash and sparks in Cinder Foundry, dripping water in the Sunken Reliquary, snow and blizzards in Frostspire Wastes, stardust and shooting stars in the Astral Abyss. Lanternrest gets rain, leaves and a little snow",
     "Weather is only to look at and listen to. It clears away for boss fights, and two friends see the same sky. Settings can turn it off",
@@ -106,16 +121,6 @@
     "World 4's landmarks, boss arenas and floors have the same finishing touches as the other worlds",
     "Attack warnings, effects and new enemies take less work to draw, so big fights should run smoother",
     "A few places and skills have new names"
-   ]
-  ],
-  [
-   "4.3.0",
-   [
-    "A great door slams shut behind you when you step into a main boss arena, with a sound of its own. Each world has its own door. It lifts when the fight is over, and it always opens for a friend who is still outside",
-    "New portals: every world builds its own arch, which climbs out of the ground and opens onto a pool of stars",
-    "Pots and treasure chests are redrawn, and a pot now breaks into its own pieces",
-    "The landmarks of Worlds 1 to 3 are repainted, and many are rebuilt from scratch",
-    "The boss arenas of Worlds 1 to 3 have new light, worn stone and floors that look carved. Something new stands behind the main bosses of Worlds 1 and 2, and it wakes when they are enraged"
    ]
   ]
  ]

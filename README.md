@@ -47,7 +47,7 @@ Find a secret room, look through the rift inside and walk in. Each of the five d
 
 ## A village to come home to
 
-**Lanternrest** is yours between fights. Fish in the pond, trade gear with a friend, practice in the training yard and set out for the next world.
+**Lanternrest** is yours between fights. Fish in the pond, trade gear with a friend, practise in the training yard and set out for the next world.
 
 ## Fight your way
 
