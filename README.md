@@ -6,12 +6,12 @@
 
 **A 16-bit style action RPG for one player or two friends online. Free, for Windows.**
 
-[![Newest version](https://img.shields.io/github/v/release/WaterFoot/EmberFall-Download?label=version&color=e8662e)](https://github.com/WaterFoot/EmberFall-Download/releases/latest)
+[![Newest version](https://img.shields.io/github/v/release/WaterFoot/TheWakingLords-Download?label=version&color=e8662e)](https://github.com/WaterFoot/TheWakingLords-Download/releases/latest)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-3b7ad8)
 ![Price: free](https://img.shields.io/badge/price-free-3a9a4c)
 ![Players: 1 or 2](https://img.shields.io/badge/players-1%20or%202%20online-8e4ad8)
 
-### [⬇ Download TheWakingLords.exe](https://github.com/WaterFoot/EmberFall-Download/releases/latest/download/TheWakingLords.exe)
+### [⬇ Download TheWakingLords.exe](https://github.com/WaterFoot/TheWakingLords-Download/releases/latest/download/TheWakingLords.exe)
 
 Open the file and play. Nothing to install, no account to make.
 
@@ -90,4 +90,4 @@ Find a secret room, look through the rift inside and walk in. Each of the five d
 - Needs Windows 11 or an up-to-date Windows 10.
 - This game used to be called Emberfall. Your hero and your updates carry on as before.
 
-What changed in each version: [Releases](https://github.com/WaterFoot/EmberFall-Download/releases)
+What changed in each version: [Releases](https://github.com/WaterFoot/TheWakingLords-Download/releases)
