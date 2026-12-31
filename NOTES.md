@@ -1,8 +1,19 @@
 **Download `TheWakingLords.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 6.1.3 only plays with 6.1.3, so both players must update.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 6.2.0 only plays with 6.2.0, so both players must update.
 
 ### New in this version
+- The merchant has a house in every camp. Walk in! There is one in each of the five worlds, and it takes the place of the merchant you used to meet by chance
+- Beat a world's first guardian and the merchant puts out new wares
+- With a friend you share the same shop: whoever buys a piece of gear first gets it
+- The dimensions behind the rifts are redrawn. 24 of their 25 enemies and mini bosses have a new body of their own, instead of looking like a recoloured enemy from the normal world. How they move, fight and how strong they are has not changed
+- New bosses to look at: the Unburnt King, Old Galehorn, Bonetide and Your Reflection
+- Every dimension has a new backdrop: a giant tree in a sea of clouds, a firestorm stopped in the middle of its blast, a drowned town under a hanging sea, a black lake that mirrors the moon, and a broken star machine around a cracked sun
+- The desktop icon is now just "The Waking Lords", without .exe. If the game's file lies on your desktop, it moves itself to its own folder (AppData\Local\Programs\The Waking Lords) and leaves a shortcut. A file you gave a name of your own stays where it is
+- This update restarts the game once
+- Both players need this version to play together. Your hero, gear and friends stay as they are
+
+### New in 6.1.3
 - The game's file now shows its full name on the desktop. The first time this version opens, TheWakingLords.exe renames itself to "The Waking Lords.exe", so Windows can put the name on two lines instead of cutting it off. A file you gave a name of your own keeps it
 - A shortcut or taskbar pin you made to the old file may have to be made again
 - This update restarts the game once. Your hero, gear and friends stay as they are
