@@ -1,8 +1,16 @@
 {
- "version": "6.1.2",
+ "version": "6.1.3",
  "size": 7335936,
- "sha256": "99e7230d5375a465b9b99b410c39fc4dbfa9227f77c3dc5f69f1551f351842a6",
+ "sha256": "71803cfb7afd60f303b3ff61725ad09063a92097ae5ffdfb95966404c0366501",
  "changes": [
+  [
+   "6.1.3",
+   [
+    "The game's file now shows its full name on the desktop. The first time this version opens, TheWakingLords.exe renames itself to \"The Waking Lords.exe\", so Windows can put the name on two lines instead of cutting it off. A file you gave a name of your own keeps it",
+    "A shortcut or taskbar pin you made to the old file may have to be made again",
+    "This update restarts the game once. Your hero, gear and friends stay as they are"
+   ]
+  ],
   [
    "6.1.2",
    [
@@ -19,7 +27,7 @@
    ]
   ],
   [
-   "6.1",
+   "6.1.1",
    [
     "Weather. It comes and goes, and every world has its own: rain, thunderstorms and blowing leaves in Verdant Ruins, ash and sparks in Cinder Foundry, dripping water in the Sunken Reliquary, snow and blizzards in Frostspire Wastes, stardust and shooting stars in the Astral Abyss. Lanternrest gets rain, leaves and a little snow",
     "Weather is only to look at and listen to. It clears away for boss fights, and two friends see the same sky. Settings can turn it off",
@@ -110,17 +118,6 @@
     "A new icon: the crowned stone face of a Lord, its eyes just lit. Windows may show the old one for a while",
     "Play now goes straight from the launcher into the opening. The window no longer goes empty as if the game had closed",
     "After this update, most updates go on in the window that is already open. Only a change to the Windows part of the game still restarts it"
-   ]
-  ],
-  [
-   "4.4.0",
-   [
-    "The game has a new name: The Waking Lords, with a new logo. Your hero, friends and updates carry over from Emberfall",
-    "A new opening: one spark wakes the signs of all four worlds, runs past each of their masters and reaches your blade. It has its own sounds. Any key skips it, and Settings can turn it off",
-    "Moving light and shadow in the Heart of the Forge. This is a trial, and you can switch it off in Settings",
-    "World 4's landmarks, boss arenas and floors have the same finishing touches as the other worlds",
-    "Attack warnings, effects and new enemies take less work to draw, so big fights should run smoother",
-    "A few places and skills have new names"
    ]
   ]
  ]
