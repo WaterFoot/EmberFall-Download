@@ -1,8 +1,28 @@
 {
- "version": "5.0.0",
- "size": 7215616,
- "sha256": "12277ceaba0b4f7290751a5842225e301b3f0cf09ad56c30ff8cfe87b8b2c19d",
+ "version": "6.0.0",
+ "size": 7332352,
+ "sha256": "f61bccb07c535e0b9b4fa7c9a31bd33a5de121c04b5147a6b1f07493f323b731",
  "changes": [
+  [
+   "6.0.0",
+   [
+    "World 5, the Astral Abyss, with two bosses: the Bellkeeper and the Last Lord",
+    "World 5 has another side too, the Unlit Sky. It is dark there: strike the lamps to light them, because what hides in the dark is hard to hurt. Four new enemies, a new mini boss called Duskwing, and two new songs",
+    "Lanternrest, a village of your own. The game now starts there, and you return there after a world. The main menu is still there: press Escape",
+    "Two new builds: Gravewarden, who raises the dead to fight for you, and Bloodsworn, who hits harder the less health is left",
+    "Five gear sets, one for each world: Rootbound, Forgeborn, Tidecaller, Snowveil and Starwoven. Wear more pieces of a set for its bonuses",
+    "Trade gear with a friend in Lanternrest. Only gear can be traded, up to 3 levels above the one who gets it, and you both have to agree",
+    "Fishing in the village pond, with a fight for every fish. Hook it, then hold E to lift the green zone and let go to sink it, and stay on the fish until it is in. A clean catch pays double. There are ten catches to find, and the rarer ones bite more often with a friend fishing beside you",
+    "Mini bosses and main bosses now drop gear for each player. You both get your own random pieces",
+    "Health no longer comes back by itself. Hearts drop after every won fight instead. Skills and gear that sped it up now make all healing stronger or bring your ability back sooner",
+    "Reviving is now a rhythm you play together. Stand beside your friend and press E each time the ring closes on the heart. The fallen friend can press along, to get up sooner and with more health. You kneel beside them, every beat brings them further up, from lying to sitting to their knees, and then they slowly get to their feet. A trainee by the training yard in Lanternrest lets you practise",
+    "Going in together is now an event. When a friend joins you in a world, and when the two of you meet its main boss, you both see a scene with your own two heroes in it. Every world has 20: ten on the way in and ten for its boss. Settings can turn them off",
+    "The opening now plays to the end; keys no longer skip it. Settings can still turn it off",
+    "Fixed: the direct connection between two players sometimes never opened, which made online play slower than it had to be",
+    "This update restarts the game once",
+    "Both players need this version to play together. Your hero, gear and friends stay as they are"
+   ]
+  ],
   [
    "5.0.0",
    [
@@ -94,14 +114,6 @@
    [
     "The Sunken Reliquary has new scenery: cathedral floors, paving, silt, walls, twisted columns, coral, sea rock and the ruins in the dark are all redrawn",
     "The light on the water is finer and calmer, so lightning warnings stand out better",
-    "Every path, wall and secret is exactly where it was"
-   ]
-  ],
-  [
-   "4.1.0",
-   [
-    "The Cinder Foundry has new scenery: ash fields, iron floors, walkways, molten slag, walls, columns, chimneys, boilers and cranes are all redrawn",
-    "The black rock around it now stands in stepped basalt columns",
     "Every path, wall and secret is exactly where it was"
    ]
   ]

@@ -19,7 +19,7 @@ Open the file and play. Nothing to install, no account to make.
 
 ---
 
-## Four worlds, four lords
+## Five worlds, each with its lord
 
 <table>
   <tr>
@@ -32,9 +32,11 @@ Open the file and play. Nothing to install, no account to make.
   </tr>
 </table>
 
+Beyond them lies the fifth world, the **Astral Abyss**, where the Last Lord waits.
+
 ## Every world has another side
 
-Find a secret room, look through the rift inside and walk in. Each of the four dimensions behind them has its own rule, its own enemies and its own boss.
+Find a secret room, look through the rift inside and walk in. Each of the five dimensions behind them has its own rule, its own enemies and its own boss.
 
 <table>
   <tr>
@@ -42,6 +44,10 @@ Find a secret room, look through the rift inside and walk in. Each of the four d
     <td width="50%"><img src="pics/sea.png" alt="Pale sand under a dark hanging sea"><br><b>The Dry Sea</b><br>The sea hangs overhead, and it drops things.</td>
   </tr>
 </table>
+
+## A village to come home to
+
+**Lanternrest** is yours between fights. Fish in the pond, trade gear with a friend, practise in the training yard and set out for the next world.
 
 ## Fight your way
 
@@ -53,9 +59,9 @@ Find a secret room, look through the rift inside and walk in. Each of the four d
 </table>
 
 - **Nine weapons**, each with its own moves and skill: sword, daggers, hammer, bow, glaive, spear, staff, scythe and gauntlets
-- **Six builds**, each with its own ability: Vanguard, Shade, Pyre, Stormcaller, Beastkeeper and Lifebinder
+- **Eight builds**, each with its own ability: Vanguard, Shade, Pyre, Stormcaller, Beastkeeper, Lifebinder, Gravewarden and Bloodsworn
 - **Play with a friend from anywhere.** Swap friend codes once, then invite or join with one click. Revive each other and strike together with a team attack
-- **Gear worth keeping**, from common finds to legendary pieces that change how you fight
+- **Gear worth keeping**, from common finds to legendary pieces that change how you fight, and five gear sets
 - **Your own hero:** hair, face, cape, outfit and colours
 - **A song for every world and every boss**
 
@@ -71,7 +77,7 @@ Find a secret room, look through the rift inside and walk in. Each of the four d
 | Build ability | `R` |
 | Jump | `Space` |
 | Dash | `Shift` or `F` |
-| Use a portal | `E` |
+| Talk, fish, revive, use a portal | `E` |
 | Gear, skills | `I`, `K` |
 | Full screen on or off | `F11` |
 

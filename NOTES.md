@@ -1,8 +1,25 @@
 **Download `TheWakingLords.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 5.0.0 only plays with 5.0.0, so both players must update.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 6.0.0 only plays with 6.0.0, so both players must update.
 
 ### New in this version
+- World 5, the Astral Abyss, with two bosses: the Bellkeeper and the Last Lord
+- World 5 has another side too, the Unlit Sky. It is dark there: strike the lamps to light them, because what hides in the dark is hard to hurt. Four new enemies, a new mini boss called Duskwing, and two new songs
+- Lanternrest, a village of your own. The game now starts there, and you return there after a world. The main menu is still there: press Escape
+- Two new builds: Gravewarden, who raises the dead to fight for you, and Bloodsworn, who hits harder the less health is left
+- Five gear sets, one for each world: Rootbound, Forgeborn, Tidecaller, Snowveil and Starwoven. Wear more pieces of a set for its bonuses
+- Trade gear with a friend in Lanternrest. Only gear can be traded, up to 3 levels above the one who gets it, and you both have to agree
+- Fishing in the village pond, with a fight for every fish. Hook it, then hold E to lift the green zone and let go to sink it, and stay on the fish until it is in. A clean catch pays double. There are ten catches to find, and the rarer ones bite more often with a friend fishing beside you
+- Mini bosses and main bosses now drop gear for each player. You both get your own random pieces
+- Health no longer comes back by itself. Hearts drop after every won fight instead. Skills and gear that sped it up now make all healing stronger or bring your ability back sooner
+- Reviving is now a rhythm you play together. Stand beside your friend and press E each time the ring closes on the heart. The fallen friend can press along, to get up sooner and with more health. You kneel beside them, every beat brings them further up, from lying to sitting to their knees, and then they slowly get to their feet. A trainee by the training yard in Lanternrest lets you practise
+- Going in together is now an event. When a friend joins you in a world, and when the two of you meet its main boss, you both see a scene with your own two heroes in it. Every world has 20: ten on the way in and ten for its boss. Settings can turn them off
+- The opening now plays to the end; keys no longer skip it. Settings can still turn it off
+- Fixed: the direct connection between two players sometimes never opened, which made online play slower than it had to be
+- This update restarts the game once
+- Both players need this version to play together. Your hero, gear and friends stay as they are
+
+### New in 5.0.0
 - Every world has another side. Find a secret room, look through the rift inside and walk in: the screen sweeps shut and opens in that world's own dimension, with no loading. What you see in the rift is the real place behind it
 - Four dimensions, each with its own rule. The Overgrown Sky: long, weightless jumps from island to island. The Frozen Fire: shots crawl while you stand still. The Dry Sea: the ocean hangs overhead and drops things. The Mirror Night: your reflection strikes when you do
 - 16 new enemies, crueller cousins of the ones you know, and four new mini bosses that drop some of the best loot in the game
