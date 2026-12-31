@@ -1,8 +1,11 @@
 **Download `TheWakingLords.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.4.1 only plays with 4.4.1, so both players must update.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.4.2 only plays with 4.4.2, so both players must update.
 
 ### New in this version
+- When an update has to restart the game, the old window now stays until the new one is up in the same place, so your desktop no longer shows in between. This starts with the next update: this one still restarts the old way
+
+### New in 4.4.1
 - A new icon: the crowned stone face of a Lord, its eyes just lit. Windows may show the old one for a while
 - Play now goes straight from the launcher into the opening. The window no longer goes empty as if the game had closed
 - After this update, most updates go on in the window that is already open. Only a change to the Windows part of the game still restarts it
