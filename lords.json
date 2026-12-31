@@ -1,8 +1,22 @@
 {
- "version": "4.7.0",
- "size": 7170048,
- "sha256": "2d4d5521605f0a8a9d69d94dd6b0023ffd790450d465c3b108e00b2a4d0ecafd",
+ "version": "5.0.0",
+ "size": 7215616,
+ "sha256": "12277ceaba0b4f7290751a5842225e301b3f0cf09ad56c30ff8cfe87b8b2c19d",
  "changes": [
+  [
+   "5.0.0",
+   [
+    "Every world has another side. Find a secret room, look through the rift inside and walk in: the screen sweeps shut and opens in that world's own dimension, with no loading. What you see in the rift is the real place behind it",
+    "Four dimensions, each with its own rule. The Overgrown Sky: long, weightless jumps from island to island. The Frozen Fire: shots crawl while you stand still. The Dry Sea: the ocean hangs overhead and drops things. The Mirror Night: your reflection strikes when you do",
+    "16 new enemies, crueller cousins of the ones you know, and four new mini bosses that drop some of the best loot in the game",
+    "Four new weapons: spear, staff, scythe and gauntlets, each with its own moves, skill, sounds and skill branch",
+    "Eight new songs, one for every dimension and one for every new mini boss",
+    "Each world now has two secret rooms instead of five. In a two-player game both of you go through a rift together",
+    "The Moon Toller can now shield its friends",
+    "Joining a friend inside a rift now brings you both back out safely",
+    "Both players need this version to play together. Your hero, gear and friends stay as they are"
+   ]
+  ],
   [
    "4.7.0",
    [
@@ -89,18 +103,6 @@
     "The Cinder Foundry has new scenery: ash fields, iron floors, walkways, molten slag, walls, columns, chimneys, boilers and cranes are all redrawn",
     "The black rock around it now stands in stepped basalt columns",
     "Every path, wall and secret is exactly where it was"
-   ]
-  ],
-  [
-   "4.0.0",
-   [
-    "World 4 is here: the Frostspire Wastes, for heroes of about level 19 to 24. It opens once you have beaten Mother Lumen",
-    "The Gale: after a clear warning the wind blows across the snow. It pushes you, foes and arrows, but never hurts. Stand behind stones and walls to stay out of it",
-    "Eight Name Stones to find, wind leaps across gaps, four new foes, a new mini-boss and a new main boss, all with their own music",
-    "Secret rooms: five in each of the four worlds. Look for cracked spots and hit them",
-    "Trees, pillars and small scenery now break. Boss arenas and the wind stones of World 4 always stand",
-    "A cleaner mini map, which shows a secret room in gold once you have found it",
-    "Playing online: both players need this version"
    ]
   ]
  ]

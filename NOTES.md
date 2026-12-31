@@ -1,8 +1,19 @@
 **Download `TheWakingLords.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.7.0 only plays with 4.7.0, so both players must update.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 5.0.0 only plays with 5.0.0, so both players must update.
 
 ### New in this version
+- Every world has another side. Find a secret room, look through the rift inside and walk in: the screen sweeps shut and opens in that world's own dimension, with no loading. What you see in the rift is the real place behind it
+- Four dimensions, each with its own rule. The Overgrown Sky: long, weightless jumps from island to island. The Frozen Fire: shots crawl while you stand still. The Dry Sea: the ocean hangs overhead and drops things. The Mirror Night: your reflection strikes when you do
+- 16 new enemies, crueller cousins of the ones you know, and four new mini bosses that drop some of the best loot in the game
+- Four new weapons: spear, staff, scythe and gauntlets, each with its own moves, skill, sounds and skill branch
+- Eight new songs, one for every dimension and one for every new mini boss
+- Each world now has two secret rooms instead of five. In a two-player game both of you go through a rift together
+- The Moon Toller can now shield its friends
+- Joining a friend inside a rift now brings you both back out safely
+- Both players need this version to play together. Your hero, gear and friends stay as they are
+
+### New in 4.7.0
 - Start over with a new hero: main menu, Hero, Reset. It asks first. Your friends, friend code and settings stay, and your last three heroes are kept, so you can bring one back
 - Closing the game saves your last moments even when the hero file is very large
 - This update restarts the game once
