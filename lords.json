@@ -1,8 +1,16 @@
 {
- "version": "4.6.1",
- "size": 7169024,
- "sha256": "400f35983d7ae21b24f961ea007670013d22dda6f0868d350f48d0421db05b29",
+ "version": "4.7.0",
+ "size": 7170048,
+ "sha256": "2d4d5521605f0a8a9d69d94dd6b0023ffd790450d465c3b108e00b2a4d0ecafd",
  "changes": [
+  [
+   "4.7.0",
+   [
+    "Start over with a new hero: main menu, Hero, Reset. It asks first. Your friends, friend code and settings stay, and your last three heroes are kept, so you can bring one back",
+    "Closing the game saves your last moments even when the hero file is very large",
+    "This update restarts the game once"
+   ]
+  ],
   [
    "4.6.1",
    [
@@ -93,14 +101,6 @@
     "Trees, pillars and small scenery now break. Boss arenas and the wind stones of World 4 always stand",
     "A cleaner mini map, which shows a secret room in gold once you have found it",
     "Playing online: both players need this version"
-   ]
-  ],
-  [
-   "3.6.0",
-   [
-    "The Verdant Ruins have new scenery: meadows, roads, temple floors, water, walls, pillars, trees, bushes and flowers are all redrawn",
-    "The temple floors are calmer, so enemies stand out better",
-    "Every path, wall and secret is exactly where it was"
    ]
   ]
  ]
