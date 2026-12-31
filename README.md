@@ -63,7 +63,7 @@ Find a secret room, look through the rift inside and walk in. Each of the five d
 - **Play with a friend from anywhere.** Swap friend codes once, then invite or join with one click. Revive each other and strike together with a team attack
 - **Gear worth keeping**, from common finds to legendary pieces that change how you fight, and five gear sets
 - **Your own hero:** hair, face, cape, outfit and colours
-- **A song for every world and every boss**
+- **A song for every world and every boss**, and weather of its own in every world
 
 <img src="pics/gear.png" alt="The gear window with a hero and their equipment" width="100%">
 

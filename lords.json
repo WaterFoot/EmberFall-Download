@@ -1,8 +1,17 @@
 {
- "version": "6.0.0",
- "size": 7332352,
- "sha256": "f61bccb07c535e0b9b4fa7c9a31bd33a5de121c04b5147a6b1f07493f323b731",
+ "version": "6.1.1",
+ "size": 7335424,
+ "sha256": "cfb0b5bd3502e7a0217d9bffbb1094e34b073c3612212bb4a417fa96cb452ea9",
  "changes": [
+  [
+   "6.1.1",
+   [
+    "Weather. It comes and goes, and every world has its own: rain, thunderstorms and blowing leaves in Verdant Ruins, ash and sparks in Cinder Foundry, dripping water in the Sunken Reliquary, snow and blizzards in Frostspire Wastes, stardust and shooting stars in the Astral Abyss. Lanternrest gets rain, leaves and a little snow",
+    "Weather is only to look at and listen to. It clears away for boss fights, and two friends see the same sky. Settings can turn it off",
+    "A new level now arrives as a beam of light from the sky, with a gold ring on the ground and a title that shows what you gained. You see your friend's new levels too",
+    "Your hero, gear and friends stay as they are"
+   ]
+  ],
   [
    "6.0.0",
    [
@@ -107,14 +116,6 @@
     "Pots and treasure chests are redrawn, and a pot now breaks into its own pieces",
     "The landmarks of Worlds 1 to 3 are repainted, and many are rebuilt from scratch",
     "The boss arenas of Worlds 1 to 3 have new light, worn stone and floors that look carved. Something new stands behind the main bosses of Worlds 1 and 2, and it wakes when they are enraged"
-   ]
-  ],
-  [
-   "4.2.0",
-   [
-    "The Sunken Reliquary has new scenery: cathedral floors, paving, silt, walls, twisted columns, coral, sea rock and the ruins in the dark are all redrawn",
-    "The light on the water is finer and calmer, so lightning warnings stand out better",
-    "Every path, wall and secret is exactly where it was"
    ]
   ]
  ]

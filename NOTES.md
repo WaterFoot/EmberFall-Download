@@ -1,8 +1,14 @@
 **Download `TheWakingLords.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 6.0.0 only plays with 6.0.0, so both players must update.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 6.1.1 only plays with 6.1.1, so both players must update.
 
 ### New in this version
+- Weather. It comes and goes, and every world has its own: rain, thunderstorms and blowing leaves in Verdant Ruins, ash and sparks in Cinder Foundry, dripping water in the Sunken Reliquary, snow and blizzards in Frostspire Wastes, stardust and shooting stars in the Astral Abyss. Lanternrest gets rain, leaves and a little snow
+- Weather is only to look at and listen to. It clears away for boss fights, and two friends see the same sky. Settings can turn it off
+- A new level now arrives as a beam of light from the sky, with a gold ring on the ground and a title that shows what you gained. You see your friend's new levels too
+- Your hero, gear and friends stay as they are
+
+### New in 6.0.0
 - World 5, the Astral Abyss, with two bosses: the Bellkeeper and the Last Lord
 - World 5 has another side too, the Unlit Sky. It is dark there: strike the lamps to light them, because what hides in the dark is hard to hurt. Four new enemies, a new mini boss called Duskwing, and two new songs
 - Lanternrest, a village of your own. The game now starts there, and you return there after a world. The main menu is still there: press Escape
