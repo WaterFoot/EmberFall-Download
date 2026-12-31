@@ -1,0 +1,107 @@
+{
+ "version": "4.6.1",
+ "size": 7169024,
+ "sha256": "400f35983d7ae21b24f961ea007670013d22dda6f0868d350f48d0421db05b29",
+ "changes": [
+  [
+   "4.6.1",
+   [
+    "The game file now has the game's name everywhere. If yours is still called Emberfall.exe, it renames itself to TheWakingLords.exe the first time this version opens. A shortcut you made to the old file has to be made again",
+    "Your hero, friends and settings stay as they are. This update restarts the game once"
+   ]
+  ],
+  [
+   "4.6.0",
+   [
+    "Every boss has a new entrance: its eyes open in the dark, then its world breaks loose around you. Attack, dash or jump to skip it"
+   ]
+  ],
+  [
+   "4.5.0",
+   [
+    "A bigger opening: the Lords open their eyes in the dark and wake with their worlds, your blade answers, and one cut opens on the title. It has new sounds",
+    "Fixed: after a main boss falls it stays quiet until the portal opens. The exploring music used to start again at once",
+    "Fixed: on a computer drawing about 30 frames a second, the music could stay the same when it should have changed",
+    "Fixed: \"Play alone\" could still invite the friend you had picked before",
+    "Fixed: a damaged save could lose a piece of gear you were wearing when you took it off"
+   ]
+  ],
+  [
+   "4.4.3",
+   [
+    "Fixed: after the opening and a long run through a world, the main boss was being drawn again in the middle of its own fight, which could make the fight stutter"
+   ]
+  ],
+  [
+   "4.4.2",
+   [
+    "When an update has to restart the game, the old window now stays until the new one is up in the same place, so your desktop no longer shows in between. This starts with the next update: this one still restarts the old way"
+   ]
+  ],
+  [
+   "4.4.1",
+   [
+    "A new icon: the crowned stone face of a Lord, its eyes just lit. Windows may show the old one for a while",
+    "Play now goes straight from the launcher into the opening. The window no longer goes empty as if the game had closed",
+    "After this update, most updates go on in the window that is already open. Only a change to the Windows part of the game still restarts it"
+   ]
+  ],
+  [
+   "4.4.0",
+   [
+    "The game has a new name: The Waking Lords, with a new logo. Your hero, friends and updates carry over from Emberfall",
+    "A new opening: one spark wakes the signs of all four worlds, runs past each of their masters and reaches your blade. It has its own sounds. Any key skips it, and Settings can turn it off",
+    "Moving light and shadow in the Heart of the Forge. This is a trial, and you can switch it off in Settings",
+    "World 4's landmarks, boss arenas and floors have the same finishing touches as the other worlds",
+    "Attack warnings, effects and new enemies take less work to draw, so big fights should run smoother",
+    "A few places and skills have new names"
+   ]
+  ],
+  [
+   "4.3.0",
+   [
+    "A great door slams shut behind you when you step into a main boss arena, with a sound of its own. Each world has its own door. It lifts when the fight is over, and it always opens for a friend who is still outside",
+    "New portals: every world builds its own arch, which climbs out of the ground and opens onto a pool of stars",
+    "Pots and treasure chests are redrawn, and a pot now breaks into its own pieces",
+    "The landmarks of Worlds 1 to 3 are repainted, and many are rebuilt from scratch",
+    "The boss arenas of Worlds 1 to 3 have new light, worn stone and floors that look carved. Something new stands behind the main bosses of Worlds 1 and 2, and it wakes when they are enraged"
+   ]
+  ],
+  [
+   "4.2.0",
+   [
+    "The Sunken Reliquary has new scenery: cathedral floors, paving, silt, walls, twisted columns, coral, sea rock and the ruins in the dark are all redrawn",
+    "The light on the water is finer and calmer, so lightning warnings stand out better",
+    "Every path, wall and secret is exactly where it was"
+   ]
+  ],
+  [
+   "4.1.0",
+   [
+    "The Cinder Foundry has new scenery: ash fields, iron floors, walkways, molten slag, walls, columns, chimneys, boilers and cranes are all redrawn",
+    "The black rock around it now stands in stepped basalt columns",
+    "Every path, wall and secret is exactly where it was"
+   ]
+  ],
+  [
+   "4.0.0",
+   [
+    "World 4 is here: the Frostspire Wastes, for heroes of about level 19 to 24. It opens once you have beaten Mother Lumen",
+    "The Gale: after a clear warning the wind blows across the snow. It pushes you, foes and arrows, but never hurts. Stand behind stones and walls to stay out of it",
+    "Eight Name Stones to find, wind leaps across gaps, four new foes, a new mini-boss and a new main boss, all with their own music",
+    "Secret rooms: five in each of the four worlds. Look for cracked spots and hit them",
+    "Trees, pillars and small scenery now break. Boss arenas and the wind stones of World 4 always stand",
+    "A cleaner mini map, which shows a secret room in gold once you have found it",
+    "Playing online: both players need this version"
+   ]
+  ],
+  [
+   "3.6.0",
+   [
+    "The Verdant Ruins have new scenery: meadows, roads, temple floors, water, walls, pillars, trees, bushes and flowers are all redrawn",
+    "The temple floors are calmer, so enemies stand out better",
+    "Every path, wall and secret is exactly where it was"
+   ]
+  ]
+ ]
+}

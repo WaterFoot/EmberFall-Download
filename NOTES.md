@@ -1,8 +1,12 @@
 **Download `TheWakingLords.exe` below and open it.** Nothing to install. Your hero carries over from the last version.
 
-Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.6.0 only plays with 4.6.0, so both players must update.
+Windows may say "unknown publisher" the first time: choose **More info**, then **Run anyway**. To play online, you and your friend need matching versions. 4.6.1 only plays with 4.6.1, so both players must update.
 
 ### New in this version
+- The game file now has the game's name everywhere. If yours is still called Emberfall.exe, it renames itself to TheWakingLords.exe the first time this version opens. A shortcut you made to the old file has to be made again
+- Your hero, friends and settings stay as they are. This update restarts the game once
+
+### New in 4.6.0
 - Every boss has a new entrance: its eyes open in the dark, then its world breaks loose around you. Attack, dash or jump to skip it
 
 ### New in 4.5.0

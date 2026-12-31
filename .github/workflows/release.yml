@@ -1,5 +1,5 @@
-# Puts Emberfall.exe and latest.json on the Releases page. Started by the tag that tools/publish.mjs pushes.
-# Both files go up in one step, so the launcher never sees a new version without its exe.
+# Puts the game and its lists (tools/bridge.mjs) on the Releases page. Started by the tag that tools/publish.mjs pushes.
+# They go up in one step, so the launcher never sees a new version without its exe.
 name: Release
 on:
   push:
@@ -15,6 +15,5 @@ jobs:
       TAG: ${{ github.ref_name }}
     steps:
       - uses: actions/checkout@v4
-      # The same file under both names: people download the new one, and every launcher asks for Emberfall.exe
-      - run: cp Emberfall.exe TheWakingLords.exe
-      - run: gh release create "$TAG" TheWakingLords.exe Emberfall.exe latest.json --verify-tag --latest --title "The Waking Lords $TAG" --notes-file NOTES.md
+      # Emberfall.exe is only there in the one version that old launchers cross over by
+      - run: gh release create "$TAG" TheWakingLords.exe $(ls Emberfall.exe 2>/dev/null) lords.json latest.json --verify-tag --latest --title "The Waking Lords $TAG" --notes-file NOTES.md

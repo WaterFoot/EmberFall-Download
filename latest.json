@@ -1,8 +1,15 @@
 {
- "version": "4.6.0",
- "size": 7168512,
- "sha256": "86868375258536c6a6a0e6d5834777331f6b0b116215213bac223f0d4b0d4f8e",
+ "version": "4.6.1",
+ "size": 7169024,
+ "sha256": "400f35983d7ae21b24f961ea007670013d22dda6f0868d350f48d0421db05b29",
  "changes": [
+  [
+   "4.6.1",
+   [
+    "The game file now has the game's name everywhere. If yours is still called Emberfall.exe, it renames itself to TheWakingLords.exe the first time this version opens. A shortcut you made to the old file has to be made again",
+    "Your hero, friends and settings stay as they are. This update restarts the game once"
+   ]
+  ],
   [
    "4.6.0",
    [
@@ -94,14 +101,6 @@
     "The Verdant Ruins have new scenery: meadows, roads, temple floors, water, walls, pillars, trees, bushes and flowers are all redrawn",
     "The temple floors are calmer, so enemies stand out better",
     "Every path, wall and secret is exactly where it was"
-   ]
-  ],
-  [
-   "3.5.0",
-   [
-    "All eight small enemies of the Verdant Ruins and the Cinder Foundry are redrawn, and now turn to show their front and back",
-    "All 25 weapons, the gloves and the boots are redrawn",
-    "With this, every character in the game has its new look. Attacks and timing are exactly as before"
    ]
   ]
  ]
